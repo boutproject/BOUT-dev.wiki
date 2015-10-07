@@ -1,3 +1,4 @@
+Publications from LLNL using BOUT++ are listed [here](https://bout.llnl.gov/html/publications/publications.php).  Publications from outside LLNL using BOUT++ are listed below:  
 **2015**  
 Walkden, NR, Dudson, BD, Easy, L, Fishpool, G & Omotani, JT 2015, 'Numerical investigation of isolated filament motion in a realistic tokamak geometry' Nuclear Fusion.  
 
