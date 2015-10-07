@@ -1,5 +1,5 @@
-**Luke Easy**
+**Luke Easy**  (University of York & CCFE)  
 
-**Brendan Shanahan**
+**Brendan Shanahan**  (University of York)  
 
-**Nick Walkden**
+**Nick Walkden**  (CCFE)  
