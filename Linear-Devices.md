@@ -1,3 +1,3 @@
-**Jarrod Leddy**
+**Jarrod Leddy**  (University of York)  
 
-**Hannah Willett**
+**Hannah Willett**  (University of York)  
