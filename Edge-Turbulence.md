@@ -1,3 +1,3 @@
-**Ben Dudson**
+**Ben Dudson**  (University of York)  
 
-**Jarrod Leddy**
+**Jarrod Leddy**  (University of York)  
