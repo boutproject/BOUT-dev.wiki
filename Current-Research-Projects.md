@@ -1,8 +1,8 @@
 BOUT++ is used for the simulation of many different devices, geometries, and physics models.  Below we detail the current projects/areas of study among BOUT++ users.
 
-[Tokamak divertor physics](https://github.com/boutproject/BOUT-dev/wiki/Divertor-Physics)  
-[Filaments & blobs](https://github.com/boutproject/BOUT-dev/wiki/Filaments-&-Blobs)  
-[Tokamak edge instabilities & turbulence](https://github.com/boutproject/BOUT-dev/wiki/Edge-Instabilities-&-Turbulence)   
-[Linear device physics](https://github.com/boutproject/BOUT-dev/wiki/Linear-Devices)   
-[Coupling with other codes](https://github.com/boutproject/BOUT-dev/wiki/Coupling-Codes)  
-[Complex Geometries](https://github.com/boutproject/BOUT-dev/wiki/Complex-Geometries)
+[Tokamak divertor physics](wiki/Divertor-Physics)  
+[Filaments & blobs](wiki/Filaments-&-Blobs)  
+[Tokamak edge instabilities & turbulence](wiki/Edge-Instabilities-&-Turbulence)   
+[Linear device physics](wiki/Linear-Devices)   
+[Coupling with other codes](wiki/Coupling-Codes)  
+[Complex Geometries](wiki/Complex-Geometries)
