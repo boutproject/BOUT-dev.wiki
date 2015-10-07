@@ -1,6 +1,6 @@
 Welcome to the BOUT-dev wiki!
 
-Branches in BOUT-dev are listed here [BOUT-dev branches](wiki/Branches)  
+Branches in BOUT-dev are listed [here](wiki/Branches)  
 
 An overview of the current research being done with BOUT++ can be found [here](wiki/Current-Research-Projects)  
 
